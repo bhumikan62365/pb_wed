@@ -1,5 +1,5 @@
 # Bhumika — Personal Portfolio (`bhumika-portfolio`)
-
+website link: https://bhumika-software-developer-ai-portfolio.ai.studio
 A modern, responsive personal developer portfolio built for **Bhumika**, a second-year B.Tech Computer Science and Engineering student at **REVA University**, showcasing academic background, technical skills, AI & computer vision projects, certifications, achievements, resume preview/download, and contact integration.
 
 ## Overview & Features
