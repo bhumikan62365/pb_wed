@@ -7,10 +7,11 @@ A modern, responsive personal developer portfolio built for **Bhumika**, a secon
 - **Hero & Academic Summary**: Split-column hero with profile portrait, quick resume download, project navigation, GitHub/LinkedIn links, and academic metrics strip.
 - **About & Education Timeline**: Detailed engineering background and vertical academic timeline covering REVA University (B.Tech CSE, 9.6 CGPA in first year), Class XII (94%), and Class X (92%).
 - **Categorized Technical Skills**: Interactive category filter across Programming Languages, Web Technologies, Frameworks & Backend, Databases, AI & Computer Vision, and Developer Tools.
-- **Featured AI & Computer Vision Projects**:
+- **Featured Projects**:
   - *Driver Behaviour Anomaly Detection Using Deep Learning*
   - *TrafficMind AI – Municipal Vision Ops*
-  - Includes an interactive project detail modal, technology breakdown, GitHub repository links, and configurable live demo URLs.
+  - *Library Hub – Smart Campus Library Platform*
+  - Includes interactive project details, technology breakdowns, GitHub repository links, and live demo links where available.
 - **Certifications & Achievements**: Editable certification structure for IBM, Wadhwani Foundation, and Udemy, alongside academic milestones and NCC Cadet participation.
 - **Resume Preview & Download**: Embedded PDF viewer (`public/resume.pdf`) with a structured fallback view, `View Resume` (new tab), and `Download Resume` actions.
 - **Validated Contact Form**: Client-side input validation and EmailJS integration (`@emailjs/browser`) with a direct `mailto:` draft fallback when EmailJS environment variables are not configured.

@@ -62,7 +62,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
 
         <div className="p-6 sm:p-8 space-y-6">
           <div className="overflow-hidden rounded-xl border border-white/[0.08] bg-[#12151E] aspect-video">
-            {!imgFailed ? (
+            {!imgFailed && project.imageUrl ? (
               <img
                 src={project.imageUrl}
                 alt={project.imageAlt}

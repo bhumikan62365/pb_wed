@@ -67,9 +67,9 @@ export const HERO_STATS: StatMetric[] = [
   },
   {
     id: 'projects',
-    value: '2',
+    value: '3',
     label: 'Featured Technical Projects',
-    detail: 'AI · Computer Vision · Full-Stack',
+    detail: 'Web · AI · Computer Vision',
   },
 ];
 
@@ -184,6 +184,24 @@ export const PROJECTS: ProjectItem[] = [
     // Editable per-project repository and demo URLs
     githubUrl: 'https://github.com/bhumikan62365',
     liveDemoUrl: '',
+  },
+  {
+    id: 'library-hub',
+    title: 'Library Hub – Smart Campus Library Platform',
+    shortCategory: 'Web Application & Book Recommendations',
+    description:
+      'A responsive digital library platform that helps students discover books, get personalized recommendations, and manage their reading activity.',
+    technologies: ['HTML5', 'CSS3', 'JavaScript', 'LocalStorage'],
+    features: [
+      'Search and filter books by title, author, subject, and category',
+      'Personalized recommendations based on interests and learning goals',
+      'Reading shelves, progress tracking, and reading challenges',
+      'Reading community and library catalog administration',
+    ],
+    imageUrl: '',
+    imageAlt: 'Library Hub smart campus library platform',
+    githubUrl: 'https://github.com/bhumikan62365/lib_hub',
+    liveDemoUrl: 'https://libraryhub-six-beta.vercel.app/',
   },
 ];
 

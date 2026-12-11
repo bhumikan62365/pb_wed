@@ -34,7 +34,7 @@ export function Projects({ onDemoUnavailable }: ProjectsProps) {
 
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
           {PROJECTS.map((project, index) => {
-            const imgFailed = Boolean(failedImages[project.id]);
+            const imgFailed = !project.imageUrl || Boolean(failedImages[project.id]);
             return (
               <motion.article
                 key={project.id}
