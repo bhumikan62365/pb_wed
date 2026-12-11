@@ -40,8 +40,8 @@ export const PROFILE: ProfileConfig = {
   // Editable LinkedIn URL: paste your actual profile link here when ready
   linkedinUrl: '',
   linkedinPlaceholder: 'https://www.linkedin.com/in/bhumika-profile-placeholder',
-  profileImageUrl: '/src/assets/images/bhumika_profile_placeholder_1796294479347.jpg',
-  profileImageAlt: 'Bhumika — Computer Science Engineering Student profile portrait',
+  profileImageUrl: '/src/assets/images/bhumika_profile_cropped.jpeg',
+  profileImageAlt: 'Bhumika at REVA University',
   resumePdfPath: '/resume.pdf',
   resumeFileName: 'Bhumika_Resume.pdf',
 };
